@@ -1,0 +1,7 @@
+# Recommended Git LFS patterns for this shared source.
+# Review and merge these into the repository root .gitattributes before upload.
+
+files/pricing_lane_changes_gtlc_microapi_2023/**/*.ang filter=lfs diff=lfs merge=lfs -text
+files/pricing_lane_changes_gtlc_microapi_2023/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+files/pricing_lane_changes_gtlc_microapi_2023/**/*.png filter=lfs diff=lfs merge=lfs -text
+files/pricing_lane_changes_gtlc_microapi_2023/**/*.xlsx filter=lfs diff=lfs merge=lfs -text
